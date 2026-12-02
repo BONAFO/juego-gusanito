@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Snake Game | Juego de la Serpiente
 
-## Getting Started
+Snake Game es una recreación del clásico juego de la serpiente, desarrollada como parte de mi portfolio personal.
 
-First, run the development server:
+El proyecto busca recuperar la esencia de este videojuego clásico mediante una experiencia sencilla, dinámica e intuitiva, adaptada tanto a dispositivos desktop como mobile.
+
+## Tecnologías
+
+- **Next.js:** framework principal para el desarrollo de la aplicación.
+- **React:** construcción de interfaces y componentes.
+- **JavaScript:** lógica del juego y funcionalidades.
+- **Tailwind CSS:** diseño y estilos responsive.
+- **CSS:** animaciones y personalizaciones visuales.
+
+## Características
+
+- Juego interactivo en tiempo real.
+- Movimiento y control de la serpiente.
+- Recolección de alimentos y acumulación de puntos.
+- Detección de colisiones.
+- Sistema de puntuación.
+- Controles adaptados a desktop y mobile.
+- Diseño responsive.
+- Interfaz visual inspirada en los juegos arcade clásicos.
+
+## Instalación
+
+Cloná el repositorio:
+
+```bash
+git clone https://github.com/BONAFO/juego-gusanito
+```
+
+Ingresá a la carpeta del proyecto:
+
+```bash
+cd juego-gusanito
+```
+
+Instalá las dependencias:
+
+```bash
+npm install
+```
+
+## Desarrollo
+
+Iniciá el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abrí [http://localhost:3000] en tu navegador.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Los cambios realizados en el código se reflejan automáticamente durante el desarrollo.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Producción
 
-## Learn More
+Generá la compilación optimizada:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Ejecutá la versión de producción:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run start
+```
 
-## Deploy on Vercel
+## Demo online
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Podés jugar y probar el proyecto desde el siguiente enlace:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+🎮 [Jugar Snake Game online](https://snake-game-flame-beta.vercel.app/)
+
+## Autor
+
+**Bruno Giuliano Bonasif Colloca**
+
+Desarrollador Full Stack
+
+Snake Game forma parte de una colección de proyectos de muestra desarrollados para demostrar mis habilidades en desarrollo web, programación e implementación de funcionalidades interactivas.

@@ -1,0 +1,32 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#080808"></rect>
+
+  <g fill="none" stroke="#e5bd78" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Silueta -->
+    <path d="M12 12 25 20 32 17 39 20 52 12 49 32
+      46 43 32 55 18 43 15 32Z"></path>
+
+    <!-- Rostro -->
+    <path d="M12 12 23 31 32 38 41 31 52 12"></path>
+    <path d="M23 31 25 43 32 49 39 43 41 31"></path>
+    <path d="M25 20 32 27 39 20"></path>
+
+    <!-- Ojos -->
+    <path d="m19 29 8 3-5 3"></path>
+    <path d="m45 29-8 3 5 3"></path>
+
+    <!-- Hocico -->
+    <path d="m27 39 5 4 5-4"></path>
+    <path d="m29 46 3 2 3-2"></path>
+
+    <!-- Detalles geométricos -->
+    <path d="M32 17v10"></path>
+  </g>
+
+  <g fill="#a66e32">
+    <circle cx="12" cy="12" r="2"></circle>
+    <circle cx="52" cy="12" r="2"></circle>
+    <circle cx="32" cy="55" r="2"></circle>
+  </g>
+</svg>
